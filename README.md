@@ -66,4 +66,30 @@ Key functions:
 - `checkRFID()` – Handles RFID authentication.
 - `checkTemperature()` – Reads temperature from DS18B20.
 - `triggerAction()` – Activates the security response.
--
+- `loop()` – Continuously monitors RFID, temperature and intrusion sensors.
+
+## Key Features
+- RFID-based authentication.
+- IR and vibration-based intrusion detection.
+- Relay-controlled security mechanism.
+- Audible alarm system.
+- Servo motor-based response mechanism.
+- Temperature monitoring.
+- Automatic return to monitoring mode after an alert.
+
+## Applications
+- Prototype ATM security systems.
+- Access-controlled enclosures.
+- Embedded security monitoring applications.
+- Restricted-access equipment protection.
+
+## Future Improvements
+- Integration of a GSM or Wi-Fi notification system.
+- Secure RFID credential management.
+- Event logging and remote monitoring.
+- Improved sensor and actuator pin allocation.
+
+## Project Status
+Developed as an academic embedded systems project.
+
+**Note:** This is a prototype implementation. The hardware configuration and sensor/actuator integration should be validated before deployment. The current source assigns the buzzer and DS18B20 data line to the same GPIO pin (D1), which requires hardware-level resolution.
